@@ -2,7 +2,7 @@
    바꿔 sw.js를 생성한다. 내용이 바뀌면 캐시 이름이 달라져 자동으로 갱신된다.
    이 파일이 아니라 sw.js를 직접 고치면 다음 빌드 때 덮어써진다. */
 
-var CACHE = "sigvet-57b97390800a";
+var CACHE = "sigvet-57b97390800b";
 var ASSETS = [
   "./",
   "./index.html",
